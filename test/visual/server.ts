@@ -46,6 +46,7 @@ function renderDashboard(): typeof import('../../src/webview/renderDashboard') {
   for (const key of Object.keys(require.cache)) {
     if (key.includes('src/webview')) delete require.cache[key];
   }
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
   return require('../../src/webview/renderDashboard.ts');
 }
 
